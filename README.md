@@ -269,10 +269,6 @@ with app.app_context():
         print(a.board_code, len(a.fetch_latest_notices()))"
 ```
 
-## 개발자
-
-2023101345 김현욱
-
 ---
 
 MIT License · 마지막 업데이트: 2026년 6월
